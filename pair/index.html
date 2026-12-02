@@ -8,23 +8,25 @@
   <meta property="og:title" content="Join me on Moments of Us">
   <meta property="og:description" content="Tap to connect our phones and send each other snaps.">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="48x48" href="../favicon.png">
+  <meta name="theme-color" content="#5a2fc4">
   <link rel="stylesheet" href="../style.css">
 </head>
-<body>
-  <div class="wrap center">
-    <section class="hero">
-      <span class="logo" style="width:72px;height:72px;border-radius:22px;margin:0 auto 20px"><svg viewBox="0 0 24 24" fill="#fff" style="width:38px;height:38px"><path d="M12 20.6S3 15.1 3 9c0-2.8 2.2-5 4.8-5 1.8 0 3.3 1 4.2 2.5C12.9 5 14.4 4 16.2 4 18.8 4 21 6.2 21 9c0 6.1-9 11.6-9 11.6z"/></svg></span>
-      <h1>You've been invited</h1>
+<body class="sky" style="min-height:100vh">
+  <div class="wrap narrow center">
+    <section style="padding:56px 0 24px">
+      <img src="../img/mark.webp" width="150" height="150" alt="" style="display:block;margin:0 auto 10px;filter:drop-shadow(0 20px 30px rgba(40,6,60,.4))">
+      <h1 style="font-size:clamp(2.4rem,8vw,3.4rem);margin:0 0 12px">You've been invited</h1>
       <p>Your partner wants to connect with you on Moments of Us, so your snaps and hearts reach each other's phones.</p>
-      <p style="color:var(--muted);font-size:.9rem">Moments of Us is the new name of Love Tracker.</p>
-      <p><a id="open" class="btn" href="#">Open in Moments of Us</a></p>
+      <p style="opacity:.8;font-size:.9rem">Moments of Us is the new name of Love Tracker.</p>
+      <p><a id="open" class="btn cream" href="#">Open in Moments of Us</a></p>
       <p style="margin-top:12px"><a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.naeemsabir.lovetracker">Don't have it? Get it free</a></p>
       <div id="manual" style="margin-top:28px">
         <p>Or, in the app, go to <b>Connect → Their code</b> and enter:</p>
         <div class="code" id="code">—</div>
       </div>
     </section>
-    <p style="color:var(--muted);font-size:.9rem">The code is only in this link's address and is never sent to this website's server.</p>
+    <p style="opacity:.8;font-size:.9rem;position:relative;z-index:1">The code is only in this link's address and is never sent to this website's server.</p>
   </div>
   <script>
     // The code lives in the #fragment, which browsers never send to the server.
